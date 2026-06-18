@@ -1,0 +1,24 @@
+<svg width="1280" height="320" viewBox="0 0 1280 320" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="BOIDS Canopy — flock together or scatter forever">
+  <title>BOIDS Canopy</title>
+  <desc>Flock together, or scatter forever.</desc>
+  <rect width="1280" height="320" fill="#0f2b1f"/>
+  <rect x="0" y="312" width="1280" height="8" fill="#94d2bd"/>
+  <text x="80" y="70" font-family="'Courier New', ui-monospace, monospace" font-size="22" letter-spacing="6" fill="#f3d36c" font-weight="700">FLOCKING SIM</text>
+  <text x="76" y="156" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="78" font-weight="700" fill="#e6f7ee" letter-spacing="-1">BOIDS Canopy</text>
+  <text x="80" y="206" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="27" fill="#adccbd" font-weight="400">Flock together, or scatter forever.</text>
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="17" font-weight="600">
+    <rect x="80" y="232" width="118" height="38" rx="19" fill="none" stroke="#94d2bd" stroke-width="1.5"/>
+    <text x="139" y="257" fill="#94d2bd" text-anchor="middle">No build</text>
+    <rect x="208" y="232" width="92" height="38" rx="19" fill="none" stroke="#94d2bd" stroke-width="1.5"/>
+    <text x="254" y="257" fill="#94d2bd" text-anchor="middle">p5.js</text>
+    <rect x="310" y="232" width="86" height="38" rx="19" fill="none" stroke="#94d2bd" stroke-width="1.5"/>
+    <text x="353" y="257" fill="#94d2bd" text-anchor="middle">MIT</text>
+  </g>
+  <g transform="translate(1010,160)">
+    <g transform="translate(18,-2) scale(1.4) rotate(-8)"><path d="M8 0 L-18 -11 L-10 0 L-18 11 Z" fill="#f3d36c"/></g>
+    <g transform="translate(-34,-30) rotate(-18)"><path d="M8 0 L-18 -11 L-10 0 L-18 11 Z" fill="#94d2bd"/></g>
+    <g transform="translate(-30,30) rotate(14)"><path d="M8 0 L-18 -11 L-10 0 L-18 11 Z" fill="#e6f7ee"/></g>
+    <g transform="translate(-74,-4) scale(0.8) rotate(-4)"><path d="M8 0 L-18 -11 L-10 0 L-18 11 Z" fill="#94d2bd"/></g>
+    <g transform="translate(46,28) scale(0.85) rotate(20)"><path d="M8 0 L-18 -11 L-10 0 L-18 11 Z" fill="#f3d36c"/></g>
+  </g>
+</svg>
